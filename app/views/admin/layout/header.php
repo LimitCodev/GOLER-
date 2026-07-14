@@ -69,7 +69,7 @@
                 <div class="admin-header-right">
                     <span class="admin-user">
                         <i data-lucide="user"></i>
-                        <?= $_SESSION['user_name'] ?? 'Admin' ?>
+                        <?= htmlspecialchars($_SESSION['user_name'] ?? 'Admin') ?>
                     </span>
                     <a href="<?= BASE_URL ?>/auth/logout" class="btn btn-ghost btn-sm">Salir</a>
                 </div>
@@ -77,7 +77,7 @@
             
             <div class="admin-content">
                 <?php if (!empty($flash)): ?>
-                <div class="alert alert-<?= $flash['type'] ?>">
-                    <?= $flash['message'] ?>
+                <div class="alert alert-<?= htmlspecialchars($flash['type'] ?? 'info') ?>">
+                    <?= htmlspecialchars($flash['message'] ?? '') ?>
                 </div>
                 <?php endif; ?>

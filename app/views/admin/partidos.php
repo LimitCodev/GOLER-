@@ -10,12 +10,12 @@
             <?php foreach ($partidos as $p): ?>
             <tr>
                 <td><?= $p['id_partido'] ?></td>
-                <td><?= $p['equipo_local_nombre'] ?></td>
-                <td class="td-center"><strong><?= $p['marcador_local'] ?> - <?= $p['marcador_visitante'] ?></strong></td>
-                <td><?= $p['equipo_visitante_nombre'] ?></td>
-                <td><?= $p['estadio_nombre'] ?? '-' ?></td>
+                <td><?= htmlspecialchars($p['equipo_local_nombre']) ?></td>
+                <td class="td-center"><strong><?= (int)$p['marcador_local'] ?> - <?= (int)$p['marcador_visitante'] ?></strong></td>
+                <td><?= htmlspecialchars($p['equipo_visitante_nombre']) ?></td>
+                <td><?= htmlspecialchars($p['estadio_nombre'] ?? '-') ?></td>
                 <td><?= date('d/m/Y', strtotime($p['fecha'])) ?></td>
-                <td><span class="badge badge-<?= $p['estado'] ?>"><?= ucfirst(str_replace('_', ' ', $p['estado'])) ?></span></td>
+                <td><span class="badge badge-<?= in_array($p['estado'] ?? '', ['programado','finalizado','en_curso','aplazado']) ? $p['estado'] : 'programado' ?>"><?= htmlspecialchars(ucfirst(str_replace('_', ' ', $p['estado'] ?? ''))) ?></span></td>
                 <td class="td-actions">
                     <button class="btn-icon-sm btn-edit" onclick='editPartido(<?= json_encode($p) ?>)'><i data-lucide="pencil"></i></button>
                 </td>
@@ -32,11 +32,11 @@
             <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
-                <div class="form-group"><label class="form-label">Equipo Local</label><select name="id_equipo_local" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= $e['nombre'] ?></option><?php endforeach; ?></select></div>
-                <div class="form-group"><label class="form-label">Equipo Visitante</label><select name="id_equipo_visitante" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= $e['nombre'] ?></option><?php endforeach; ?></select></div>
-                <div class="form-group"><label class="form-label">Estadio</label><select name="id_estadio" class="form-input"><?php foreach($estadios as $e): ?><option value="<?= $e['id_estadio'] ?>"><?= $e['nombre'] ?></option><?php endforeach; ?></select></div>
-                <div class="form-group"><label class="form-label">Grupo</label><select name="id_grupo" class="form-input"><option value="">Ninguno</option><?php foreach($grupos as $g): ?><option value="<?= $g['id_grupo'] ?>"><?= $g['nombre'] ?></option><?php endforeach; ?></select></div>
-                <div class="form-group"><label class="form-label">Fase</label><select name="id_fase" class="form-input"><option value="">Ninguna</option><?php foreach($fases as $f): ?><option value="<?= $f['id_fase'] ?>"><?= $f['nombre'] ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Equipo Local</label><select name="id_equipo_local" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= htmlspecialchars($e['nombre']) ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Equipo Visitante</label><select name="id_equipo_visitante" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= htmlspecialchars($e['nombre']) ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Estadio</label><select name="id_estadio" class="form-input"><?php foreach($estadios as $e): ?><option value="<?= $e['id_estadio'] ?>"><?= htmlspecialchars($e['nombre']) ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Grupo</label><select name="id_grupo" class="form-input"><option value="">Ninguno</option><?php foreach($grupos as $g): ?><option value="<?= $g['id_grupo'] ?>"><?= htmlspecialchars($g['nombre']) ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Fase</label><select name="id_fase" class="form-input"><option value="">Ninguna</option><?php foreach($fases as $f): ?><option value="<?= $f['id_fase'] ?>"><?= htmlspecialchars($f['nombre']) ?></option><?php endforeach; ?></select></div>
                 <div class="form-group"><label class="form-label">Fecha</label><input type="date" name="fecha" class="form-input" required></div>
                 <div class="form-group"><label class="form-label">Hora</label><input type="time" name="hora" class="form-input" required></div>
                 <div class="form-group"><label class="form-label">Marcador Local</label><input type="number" name="marcador_local" class="form-input" min="0" value="0"></div>

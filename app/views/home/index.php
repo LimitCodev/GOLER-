@@ -567,14 +567,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     var pieCtx = document.getElementById('pieChart');
     if (pieCtx) {
-        var pieData = [
-            { name: 'UEFA', value: 112, color: '#FFC93C' },
-            { name: 'CONMEBOL', value: 42, color: '#0B6E4F' },
-            { name: 'CONCACAF', value: 18, color: '#F0EDE8' },
-            { name: 'CAF', value: 31, color: '#A78BFA' },
-            { name: 'AFC', value: 28, color: '#34D399' },
-            { name: 'OFC', value: 5, color: '#F97316' }
-        ];
+        var pieData = <?= json_encode(array_map(fn($c) => ['name' => $c['nombre'], 'value' => (int)$c['total'], 'color' => ['UEFA'=>'#FFC93C','CONMEBOL'=>'#0B6E4F','CONCACAF'=>'#F0EDE8','CAF'=>'#A78BFA','AFC'=>'#34D399','OFC'=>'#F97316'][$c['nombre']] ?? '#666'], $confederaciones ?? [])) ?>;
+        var confColors = { 'UEFA': '#FFC93C', 'CONMEBOL': '#0B6E4F', 'CONCACAF': '#F0EDE8', 'CAF': '#A78BFA', 'AFC': '#34D399', 'OFC': '#F97316' };
         new Chart(pieCtx.getContext('2d'), {
             type: 'doughnut',
             data: { labels: pieData.map(function(d){ return d.name; }), datasets: [{ data: pieData.map(function(d){ return d.value; }), backgroundColor: pieData.map(function(d){ return d.color; }), borderWidth: 0, padding: 2 }] },

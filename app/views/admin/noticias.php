@@ -10,8 +10,8 @@
             <?php foreach ($noticias as $n): ?>
             <tr>
                 <td><?= $n['id_noticia'] ?></td>
-                <td><?= $n['titulo'] ?></td>
-                <td><?= $n['autor_nombre'] ?? '-' ?></td>
+                <td><?= htmlspecialchars($n['titulo']) ?></td>
+                <td><?= htmlspecialchars($n['autor_nombre'] ?? '-') ?></td>
                 <td><?= date('d/m/Y H:i', strtotime($n['fecha_publicacion'])) ?></td>
                 <td class="td-actions">
                     <button class="btn-icon-sm btn-edit" onclick='editNoticia(<?= json_encode($n) ?>)'><i data-lucide="pencil"></i></button>
@@ -32,7 +32,7 @@
                 <div class="form-group form-group-full"><label class="form-label">Título</label><input type="text" name="titulo" class="form-input" required></div>
                 <div class="form-group form-group-full"><label class="form-label">Contenido</label><textarea name="contenido" class="form-input form-textarea" rows="6" required></textarea></div>
                 <div class="form-group"><label class="form-label">Imagen</label><input type="file" name="imagen" class="form-input" accept="image/*"></div>
-                <div class="form-group"><label class="form-label">Autor</label><select name="id_usuario" class="form-input"><option value="">Seleccionar</option><?php foreach($usuarios as $u): ?><option value="<?= $u['id_usuario'] ?>"><?= $u['nombre'] ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Autor</label><select name="id_usuario" class="form-input"><option value="">Seleccionar</option><?php foreach($usuarios as $u): ?><option value="<?= $u['id_usuario'] ?>"><?= htmlspecialchars($u['nombre']) ?></option><?php endforeach; ?></select></div>
             </div>
             <div class="modal-footer"><button type="submit" class="btn btn-gold">Guardar</button></div>
         </form>

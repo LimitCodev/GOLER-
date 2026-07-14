@@ -15,6 +15,14 @@ class HomeController extends Controller {
             'goleadores' => $estadisticaModel->getRankingGoleadores(8),
             'equiposDestacados' => $equipoModel->getAll(),
             'estadisticasEquipos' => $estadisticaEquipo->getAll(),
+            'confederaciones' => $this->db->fetchAll(
+                "SELECT confederacion as nombre, COUNT(*) as total
+                 FROM goles g
+                 JOIN equipos e ON g.id_equipo = e.id_equipo
+                 JOIN paises p ON e.id_pais = p.id_pais
+                 GROUP BY confederacion
+                 ORDER BY total DESC"
+            ),
             'stats' => [
                 'totalEquipos' => $this->db->count('equipos'),
                 'totalPartidos' => $this->db->count('partidos'),

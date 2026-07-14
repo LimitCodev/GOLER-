@@ -10,9 +10,9 @@
             <?php foreach ($usuarios as $u): ?>
             <tr>
                 <td><?= $u['id_usuario'] ?></td>
-                <td><?= $u['nombre'] ?></td>
-                <td><?= $u['email'] ?></td>
-                <td><span class="badge badge-sm"><?= $u['rol_nombre'] ?? 'Usuario' ?></span></td>
+                <td><?= htmlspecialchars($u['nombre']) ?></td>
+                <td><?= htmlspecialchars($u['email']) ?></td>
+                <td><span class="badge badge-sm"><?= htmlspecialchars($u['rol_nombre'] ?? 'Usuario') ?></span></td>
                 <td class="td-actions">
                     <button class="btn-icon-sm btn-edit" onclick='editUsuario(<?= json_encode($u) ?>)'><i data-lucide="pencil"></i></button>
                 </td>
@@ -32,7 +32,7 @@
                 <div class="form-group"><label class="form-label">Nombre</label><input type="text" name="nombre" class="form-input" required></div>
                 <div class="form-group"><label class="form-label">Email</label><input type="email" name="email" class="form-input" required></div>
                 <div class="form-group"><label class="form-label">Contraseña</label><input type="password" name="password" class="form-input" id="form_password" placeholder="Dejar vacío para mantener"></div>
-                <div class="form-group"><label class="form-label">Rol</label><select name="id_rol" class="form-input" required><?php foreach($roles as $r): ?><option value="<?= $r['id_rol'] ?>"><?= $r['nombre'] ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Rol</label><select name="id_rol" class="form-input" required><?php foreach($roles as $r): ?><option value="<?= $r['id_rol'] ?>"><?= htmlspecialchars($r['nombre']) ?></option><?php endforeach; ?></select></div>
             </div>
             <div class="modal-footer"><button type="submit" class="btn btn-gold">Guardar</button></div>
         </form>

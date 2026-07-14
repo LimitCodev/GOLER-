@@ -7,14 +7,14 @@
             <div class="noticia-full-meta">
                 <span class="news-date"><?= date('d/m/Y H:i', strtotime($n['fecha_publicacion'])) ?></span>
                 <?php if (!empty($n['autor_nombre'])): ?>
-                <span class="noticia-author">Por <?= $n['autor_nombre'] ?></span>
+                <span class="noticia-author">Por <?= htmlspecialchars($n['autor_nombre']) ?></span>
                 <?php endif; ?>
             </div>
-            <h1 class="noticia-full-title"><?= $n['titulo'] ?></h1>
+            <h1 class="noticia-full-title"><?= htmlspecialchars($n['titulo']) ?></h1>
             <?php if ($n['imagen']): ?>
-            <img src="<?= BASE_URL ?>/uploads/<?= $n['imagen'] ?>" alt="<?= $n['titulo'] ?>" class="noticia-full-img" loading="lazy">
+            <img src="<?= BASE_URL ?>/uploads/<?= htmlspecialchars($n['imagen']) ?>" alt="<?= htmlspecialchars($n['titulo']) ?>" class="noticia-full-img" loading="lazy">
             <?php endif; ?>
-            <div class="noticia-full-content"><?= nl2br($n['contenido']) ?></div>
+            <div class="noticia-full-content"><?= nl2br(htmlspecialchars($n['contenido'] ?? '')) ?></div>
         </article>
     </div>
 </section>

@@ -10,10 +10,10 @@
             <?php foreach ($multimedia as $m): ?>
             <tr>
                 <td><?= $m['id_multimedia'] ?></td>
-                <td><?= $m['partido_descripcion'] ?? 'Sin partido' ?></td>
-                <td><span class="badge badge-sm"><?= $m['tipo'] ?></span></td>
-                <td class="td-truncate"><?= $m['url'] ?></td>
-                <td><?= $m['descripcion'] ?? '-' ?></td>
+                <td><?= htmlspecialchars($m['partido_descripcion'] ?? 'Sin partido') ?></td>
+                <td><span class="badge badge-sm"><?= htmlspecialchars($m['tipo']) ?></span></td>
+                <td class="td-truncate"><?= htmlspecialchars($m['url']) ?></td>
+                <td><?= htmlspecialchars($m['descripcion'] ?? '-') ?></td>
                 <td class="td-actions">
                     <button class="btn-icon-sm btn-edit" onclick='editMultimedia(<?= json_encode($m) ?>)'><i data-lucide="pencil"></i></button>
                 </td>
@@ -30,7 +30,7 @@
             <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
-                <div class="form-group"><label class="form-label">Partido</label><select name="id_partido" class="form-input" required><?php foreach($partidos as $p): ?><option value="<?= $p['id_partido'] ?>"><?= $p['equipo_local_nombre'] . ' vs ' . $p['equipo_visitante_nombre'] . ' (' . date('d/m/Y', strtotime($p['fecha'])) . ')' ?></option><?php endforeach; ?></select></div>
+                <div class="form-group"><label class="form-label">Partido</label><select name="id_partido" class="form-input" required><?php foreach($partidos as $p): ?><option value="<?= $p['id_partido'] ?>"><?= htmlspecialchars($p['equipo_local_nombre'] . ' vs ' . $p['equipo_visitante_nombre'] . ' (' . date('d/m/Y', strtotime($p['fecha'])) . ')') ?></option><?php endforeach; ?></select></div>
                 <div class="form-group"><label class="form-label">Tipo</label><select name="tipo" class="form-input" required><option value="imagen">Imagen</option><option value="video">Video</option><option value="galeria">Galería</option></select></div>
                 <div class="form-group form-group-full"><label class="form-label">URL</label><input type="url" name="url" class="form-input" required placeholder="https://..."></div>
                 <div class="form-group form-group-full"><label class="form-label">Descripción</label><input type="text" name="descripcion" class="form-input"></div>

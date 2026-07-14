@@ -3,6 +3,7 @@ class UsuarioController extends Controller {
     public function loginForm() {
         $this->view('auth/login', [
             'titulo' => 'Iniciar Sesión | GOLERO',
+            'flash' => $this->getFlash(),
         ]);
     }
 

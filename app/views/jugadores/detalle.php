@@ -6,9 +6,9 @@
         <div class="player-hero gsap-reveal">
             <div class="player-hero-number">#<?= $j['dorsal'] ?></div>
             <div class="player-hero-info">
-                <h1 class="player-hero-name"><?= $j['nombre'] ?></h1>
-                <span class="player-hero-pos"><?= $j['posicion'] ?></span>
-                <span class="player-hero-team"><?= $j['equipo_nombre'] ?? '' ?></span>
+                <h1 class="player-hero-name"><?= htmlspecialchars($j['nombre']) ?></h1>
+                <span class="player-hero-pos"><?= htmlspecialchars($j['posicion']) ?></span>
+                <span class="player-hero-team"><?= htmlspecialchars($j['equipo_nombre'] ?? '') ?></span>
             </div>
         </div>
 

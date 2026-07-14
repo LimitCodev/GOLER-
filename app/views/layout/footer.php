@@ -26,18 +26,15 @@
                 <div class="footer-section">
                     <h4 class="footer-title">Sistema</h4>
                     <ul class="footer-list">
-                        <li><a href="<?= BASE_URL ?>/auth/login">Admin Panel</a></li>
-                        <li><a href="#">Login</a></li>
-                        <li><a href="#">Base de Datos</a></li>
-                        <li><a href="#">Triggers SQL</a></li>
-                        <li><a href="#">Documentación</a></li>
+                        <li><a href="<?= BASE_URL ?>/auth/login">Iniciar Sesión</a></li>
+                        <li><a href="<?= BASE_URL ?>/admin">Panel Admin</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4 class="footer-title">Tecnologías</h4>
                     <ul class="footer-list tech-list">
-                        <li>PHP 8.2</li>
-                        <li>MySQL 8.0</li>
+                        <li>PHP 8.5</li>
+                        <li>MariaDB 12.3</li>
                         <li>GSAP + ScrollTrigger</li>
                         <li>Chart.js</li>
                         <li>Swiper.js</li>

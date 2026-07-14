@@ -13,7 +13,7 @@
             <div class="stats-card gsap-reveal">
                 <div class="stats-card-header"><span class="stats-card-label">Ranking</span><h3 class="stats-card-title">Tabla de Goleadores</h3></div>
                 <div class="scorer-list">
-                    <?php foreach ($goleadores as $i => $g): ?>
+                    <?php foreach (($goleadores ?? []) as $i => $g): ?>
                     <div class="scorer-bar gsap-reveal" data-delay="<?= $i * 0.08 ?>">
                         <span class="scorer-rank <?= $i < 3 ? 'scorer-rank-medal-' . ($i+1) : '' ?>"><?= $i+1 ?></span>
                         <div class="scorer-info"><div class="scorer-name"><?= $g['jugador_nombre'] ?> <?= $g['jugador_apellido'] ?? '' ?></div><div class="scorer-country"><?= $g['equipo_nombre'] ?? '' ?></div></div>

@@ -5,7 +5,7 @@
         <p class="auth-subtitle">Acceso al panel administrativo</p>
 
         <?php if (!empty($flash)): ?>
-        <div class="alert alert-<?= $flash['type'] ?>"><?= $flash['message'] ?></div>
+        <div class="alert alert-<?= htmlspecialchars($flash['type'] ?? 'info') ?>"><?= htmlspecialchars($flash['message'] ?? '') ?></div>
         <?php endif; ?>
 
         <form method="POST" action="<?= BASE_URL ?>/auth/login" class="auth-form">
