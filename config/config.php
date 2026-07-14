@@ -37,7 +37,18 @@ define('ITEMS_PER_PAGE', 12);
 
 // Configuración de sesión
 if (session_status() === PHP_SESSION_NONE) {
+    ini_set('session.cookie_httponly', 1);
+    ini_set('session.use_strict_mode', 1);
+    ini_set('session.cookie_samesite', 'Lax');
     session_start();
+    if (empty($_SESSION['created_at'])) {
+        $_SESSION['created_at'] = time();
+    } elseif (time() - $_SESSION['created_at'] > 3600) {
+        session_unset();
+        session_destroy();
+        session_start();
+        $_SESSION['created_at'] = time();
+    }
 }
 
 // Funciones de utilidad
@@ -83,7 +94,7 @@ function get_flag(string $pais): string {
         'Catar' => "\xF0\x9F\x87\xB6\xF0\x9F\x87\xA6",
         'Brasil' => "\xF0\x9F\x87\xA7\xF0\x9F\x87\xB7",
         'Marruecos' => "\xF0\x9F\x87\xB2\xF0\x9F\x87\xA6",
-        'Escocia' => "\xF0\x9F\x8F\xB4\xF0\x9F\x87\xA6\xF0\x9F\x87\xB4\xF0\x9F\x87\xB3\xF0\x9F\x87\xBF",
+        'Escocia' => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}",
         'Haiti' => "\xF0\x9F\x87\xAD\xF0\x9F\x87\xB9",
         'Estados Unidos' => "\xF0\x9F\x87\xBA\xF0\x9F\x87\xB8",
         'Australia' => "\xF0\x9F\x87\xA6\xF0\x9F\x87\xBA",
@@ -117,7 +128,7 @@ function get_flag(string $pais): string {
         'Portugal' => "\xF0\x9F\x87\xB5\xF0\x9F\x87\xB9",
         'RD Congo' => "\xF0\x9F\x87\xA9\xF0\x9F\x87\xAC",
         'Uzbekistan' => "\xF0\x9F\x87\xBA\xF0\x9F\x87\xBF",
-        'Inglaterra' => "\xF0\x9F\x8F\xB4\xF0\x9F\x87\xA6\xF0\x9F\x87\xAC\xF0\x9F\x87\xA7",
+        'Inglaterra' => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}",
         'Croacia' => "\xF0\x9F\x87\xAD\xF0\x9F\x87\xB7",
         'Ghana' => "\xF0\x9F\x87\xAC\xF0\x9F\x87\xAD",
         'Panama' => "\xF0\x9F\x87\xB5\xF0\x9F\x87\xA6",

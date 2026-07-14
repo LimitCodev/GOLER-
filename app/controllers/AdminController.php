@@ -2,7 +2,7 @@
 class AdminController extends Controller {
     public function __construct() {
         parent::__construct();
-        // Allow demo access without login for academic purposes
+        $this->requireAdmin();
     }
 
     public function index() {
@@ -35,6 +35,7 @@ class AdminController extends Controller {
     }
 
     public function guardarPartido() {
+        $this->requireCsrf();
         $model = new Partido();
         $data = [
             'id_equipo_local' => $this->getPost('id_equipo_local'),
@@ -73,6 +74,7 @@ class AdminController extends Controller {
     }
 
     public function guardarEquipo() {
+        $this->requireCsrf();
         $model = new Equipo();
         $data = [
             'id_pais' => $this->getPost('id_pais'),
@@ -104,6 +106,7 @@ class AdminController extends Controller {
     }
 
     public function guardarJugador() {
+        $this->requireCsrf();
         $model = new Jugador();
         $data = [
             'id_equipo' => $this->getPost('id_equipo'),
@@ -135,6 +138,7 @@ class AdminController extends Controller {
     }
 
     public function guardarNoticia() {
+        $this->requireCsrf();
         $model = new Noticia();
         $data = [
             'titulo' => $this->getPost('titulo'),
@@ -165,6 +169,7 @@ class AdminController extends Controller {
     }
 
     public function guardarUsuario() {
+        $this->requireCsrf();
         $model = new Usuario();
         $data = [
             'nombre' => $this->getPost('nombre'),
@@ -200,6 +205,7 @@ class AdminController extends Controller {
     }
 
     public function guardarGol() {
+        $this->requireCsrf();
         $model = new Gol();
         $data = [
             'id_partido' => $this->getPost('id_partido'),
@@ -223,6 +229,7 @@ class AdminController extends Controller {
     }
 
     public function guardarMultimedia() {
+        $this->requireCsrf();
         $model = new Multimedia();
         $data = [
             'id_partido' => $this->getPost('id_partido') ?: null,

@@ -28,6 +28,7 @@
     <div class="modal">
         <div class="modal-header"><h3>Gol</h3><button class="modal-close" onclick="document.getElementById('modalForm').classList.remove('open')">&times;</button></div>
         <form method="POST" action="<?= BASE_URL ?>/admin/gol/guardar" class="modal-body">
+            <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
                 <div class="form-group"><label class="form-label">Partido</label><select name="id_partido" class="form-input" required><?php foreach($partidos as $p): ?><option value="<?= $p['id_partido'] ?>"><?= $p['equipo_local_nombre'] . ' vs ' . $p['equipo_visitante_nombre'] . ' (' . date('d/m/Y', strtotime($p['fecha'])) . ')' ?></option><?php endforeach; ?></select></div>

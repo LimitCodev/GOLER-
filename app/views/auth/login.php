@@ -9,6 +9,7 @@
         <?php endif; ?>
 
         <form method="POST" action="<?= BASE_URL ?>/auth/login" class="auth-form">
+            <?= $this->csrfField() ?>
             <div class="form-group">
                 <label class="form-label">Correo electrónico</label>
                 <input type="email" name="email" class="form-input" required placeholder="admin@golero.com">

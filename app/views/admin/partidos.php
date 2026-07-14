@@ -29,6 +29,7 @@
     <div class="modal">
         <div class="modal-header"><h3>Partido</h3><button class="modal-close" onclick="document.getElementById('modalForm').classList.remove('open')">&times;</button></div>
         <form method="POST" action="<?= BASE_URL ?>/admin/partidos/guardar" class="modal-body">
+            <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
                 <div class="form-group"><label class="form-label">Equipo Local</label><select name="id_equipo_local" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= $e['nombre'] ?></option><?php endforeach; ?></select></div>

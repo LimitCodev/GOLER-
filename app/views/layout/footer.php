@@ -26,7 +26,7 @@
                 <div class="footer-section">
                     <h4 class="footer-title">Sistema</h4>
                     <ul class="footer-list">
-                        <li><a href="<?= BASE_URL ?>/admin">Admin Panel</a></li>
+                        <li><a href="<?= BASE_URL ?>/auth/login">Admin Panel</a></li>
                         <li><a href="#">Login</a></li>
                         <li><a href="#">Base de Datos</a></li>
                         <li><a href="#">Triggers SQL</a></li>

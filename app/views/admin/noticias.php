@@ -26,6 +26,7 @@
     <div class="modal">
         <div class="modal-header"><h3>Noticia</h3><button class="modal-close" onclick="document.getElementById('modalForm').classList.remove('open')">&times;</button></div>
         <form method="POST" action="<?= BASE_URL ?>/admin/noticias/guardar" class="modal-body" enctype="multipart/form-data">
+            <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
                 <div class="form-group form-group-full"><label class="form-label">Título</label><input type="text" name="titulo" class="form-input" required></div>

@@ -26,6 +26,7 @@
     <div class="modal">
         <div class="modal-header"><h3>Usuario</h3><button class="modal-close" onclick="document.getElementById('modalForm').classList.remove('open')">&times;</button></div>
         <form method="POST" action="<?= BASE_URL ?>/admin/usuarios/guardar" class="modal-body">
+            <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
                 <div class="form-group"><label class="form-label">Nombre</label><input type="text" name="nombre" class="form-input" required></div>

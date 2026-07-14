@@ -525,7 +525,7 @@ window.scrollTo(0, 0);
                         <p class="admin-cta-title">Panel Administrativo</p>
                         <p class="admin-cta-desc">CRUD completo de partidos, goles, jugadores, multimedia y triggers SQL.</p>
                     </div>
-                    <a href="<?= BASE_URL ?>/admin" class="btn btn-gold btn-sm">
+                    <a href="<?= BASE_URL ?>/auth/login" class="btn btn-gold btn-sm">
                         Acceder <i data-lucide="arrow-right"></i>
                     </a>
                 </div>

@@ -14,7 +14,7 @@ $flags = [
     'Catar'              => '🇶🇦',
     'Brasil'             => '🇧🇷',
     'Marruecos'          => '🇲🇦',
-    'Escocia'            => '🏴󠁧󠁢󠁳󠁣󠁴󠁿',
+    'Escocia'            => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}",
     'Haiti'              => '🇭🇹',
     'Estados Unidos'     => '🇺🇸',
     'Australia'          => '🇦🇺',
@@ -48,7 +48,7 @@ $flags = [
     'Portugal'           => '🇵🇹',
     'RD Congo'           => '🇨🇩',
     'Uzbekistan'         => '🇺🇿',
-    'Inglaterra'         => '🏴󠁧󠁢󠁥󠁮󠁧󠁿',
+    'Inglaterra'         => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}",
     'Croacia'            => '🇭🇷',
     'Ghana'              => '🇬🇭',
     'Panama'             => '🇵🇦',
@@ -67,7 +67,7 @@ $confederaciones_count = 6;
 $flags = [
     'Mexico' => '🇲🇽', 'Sudafrica' => '🇿🇦', 'Corea del Sur' => '🇰🇷', 'Chequia' => '🇨🇿',
     'Suiza' => '🇨🇭', 'Canada' => '🇨🇦', 'Bosnia y Herzegovina' => '🇧🇦', 'Catar' => '🇶🇦',
-    'Brasil' => '🇧🇷', 'Marruecos' => '🇲🇦', 'Escocia' => '🏴󠁧󠁢󠁳󠁣󠁴󠁿', 'Haiti' => '🇭🇹',
+    'Brasil' => '🇧🇷', 'Marruecos' => '🇲🇦',     'Escocia' => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0073}\u{E0063}\u{E0074}\u{E007F}", 'Haiti' => '🇭🇹',
     'Estados Unidos' => '🇺🇸', 'Australia' => '🇦🇺', 'Paraguay' => '🇵🇾', 'Turquia' => '🇹🇷',
     'Alemania' => '🇩🇪', 'Costa de Marfil' => '🇨🇮', 'Ecuador' => '🇪🇨', 'Curazao' => '🇨🇼',
     'Paises Bajos' => '🇳🇱', 'Japon' => '🇯🇵', 'Suecia' => '🇸🇪', 'Tunez' => '🇹🇳',
@@ -76,7 +76,7 @@ $flags = [
     'Francia' => '🇫🇷', 'Noruega' => '🇳🇴', 'Senegal' => '🇸🇳', 'Irak' => '🇮🇶',
     'Argentina' => '🇦🇷', 'Austria' => '🇦🇹', 'Argelia' => '🇩🇿', 'Jordania' => '🇯🇴',
     'Colombia' => '🇨🇴', 'Portugal' => '🇵🇹', 'RD Congo' => '🇨🇩', 'Uzbekistan' => '🇺🇿',
-    'Inglaterra' => '🏴󠁧󠁢󠁥󠁮󠁧󠁿', 'Croacia' => '🇭🇷', 'Ghana' => '🇬🇭', 'Panama' => '🇵🇦',
+    'Inglaterra' => "\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}", 'Croacia' => '🇭🇷', 'Ghana' => '🇬🇭', 'Panama' => '🇵🇦',
 ];
 ?>
 

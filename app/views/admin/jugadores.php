@@ -28,6 +28,7 @@
     <div class="modal">
         <div class="modal-header"><h3>Jugador</h3><button class="modal-close" onclick="document.getElementById('modalForm').classList.remove('open')">&times;</button></div>
         <form method="POST" action="<?= BASE_URL ?>/admin/jugadores/guardar" class="modal-body">
+            <?= $this->csrfField() ?>
             <input type="hidden" name="id" id="form_id">
             <div class="form-grid">
                 <div class="form-group"><label class="form-label">Equipo</label><select name="id_equipo" class="form-input" required><?php foreach($equipos as $e): ?><option value="<?= $e['id_equipo'] ?>"><?= $e['nombre'] ?></option><?php endforeach; ?></select></div>

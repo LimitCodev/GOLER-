@@ -104,7 +104,7 @@
                     <span class="live-dot"></span>
                     EN VIVO
                 </span>
-                <a href="<?= BASE_URL ?>/admin" class="btn btn-gold btn-sm">
+                <a href="<?= BASE_URL ?>/auth/login" class="btn btn-gold btn-sm">
                     Admin Panel
                 </a>
             </div>
@@ -123,7 +123,7 @@
             <a href="<?= BASE_URL ?>/equipos" class="mobile-link">Equipos</a>
             <a href="<?= BASE_URL ?>/estadisticas" class="mobile-link">Estadísticas</a>
             <a href="<?= BASE_URL ?>/noticias" class="mobile-link">Noticias</a>
-            <a href="<?= BASE_URL ?>/admin" class="mobile-link">Admin Panel</a>
+            <a href="<?= BASE_URL ?>/auth/login" class="mobile-link">Admin Panel</a>
         </div>
     </div>
 

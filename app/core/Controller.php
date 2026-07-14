@@ -18,7 +18,6 @@ class Controller {
             return;
         }
 
-        // Layout wrapper
         require BASE_PATH . '/app/views/layout/header.php';
         require $viewFile;
         require BASE_PATH . '/app/views/layout/footer.php';
@@ -87,5 +86,28 @@ class Controller {
             return $flash;
         }
         return null;
+    }
+
+    protected function csrfToken(): string {
+        if (empty($_SESSION['csrf_token'])) {
+            $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+        }
+        return $_SESSION['csrf_token'];
+    }
+
+    protected function csrfField(): string {
+        return '<input type="hidden" name="_token" value="' . $this->csrfToken() . '">';
+    }
+
+    protected function verifyCsrf(): bool {
+        $token = $_POST['_token'] ?? '';
+        return !empty($token) && hash_equals($_SESSION['csrf_token'] ?? '', $token);
+    }
+
+    protected function requireCsrf() {
+        if (!$this->verifyCsrf()) {
+            http_response_code(403);
+            die('Token CSRF inválido. Vuelve e intenta de nuevo.');
+        }
     }
 }
