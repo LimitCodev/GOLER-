@@ -339,13 +339,13 @@ window.scrollTo(0, 0);
                     }
                     foreach ($goleadores ?? [] as $i => $scorer):
                         $fullName = trim(($scorer['jugador_nombre'] ?? '') . ' ' . ($scorer['jugador_apellido'] ?? ''));
-                        $countryLabel = trim(($scorer['pais_nombre'] ?? '') . ' ' . ($scorer['equipo_nombre'] ?? ''));
+                        $teamName = $scorer['equipo_nombre'] ?? $scorer['pais_nombre'] ?? '';
                     ?>
                     <div class="scorer-bar" data-delay="<?= $i * 0.09 ?>">
                         <span class="scorer-rank <?= $i < 3 ? 'scorer-rank-medal-' . ($i+1) : '' ?>"><?= $i+1 ?></span>
                         <div class="scorer-info">
                             <div class="scorer-name"><?= htmlspecialchars($fullName) ?></div>
-                            <div class="scorer-country"><?= htmlspecialchars($countryLabel) ?></div>
+                            <div class="scorer-country"><?= htmlspecialchars($teamName) ?></div>
                         </div>
                         <div class="scorer-bars">
                             <div class="scorer-bar-row">

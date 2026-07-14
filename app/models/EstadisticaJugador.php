@@ -55,7 +55,8 @@ class EstadisticaJugador {
              FROM {$this->table} ej
              LEFT JOIN jugadores j ON ej.id_jugador = j.id_jugador
              LEFT JOIN equipos e ON ej.id_equipo = e.id_equipo
-             LEFT JOIN paises p ON j.id_pais = p.id_pais
+             LEFT JOIN paises p ON e.id_pais = p.id_pais
+             WHERE ej.goles > 0
              ORDER BY ej.goles DESC, ej.asistencias DESC
              LIMIT " . (int)$limit
         );
