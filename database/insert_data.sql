@@ -893,3 +893,38 @@ JOIN (
     FROM goles GROUP BY id_jugador
 ) g ON ej.id_jugador = g.id_jugador
 SET ej.partidos_jugados = g.pj;
+
+-- Calcular estadísticas de EQUIPOS desde partidos finalizados
+UPDATE estadisticas_equipo ee
+JOIN (
+    SELECT equipo_id,
+        COUNT(*) AS pj,
+        SUM(CASE WHEN puntos = 3 THEN 1 ELSE 0 END) AS ganados,
+        SUM(CASE WHEN puntos = 1 THEN 1 ELSE 0 END) AS empatados,
+        SUM(CASE WHEN puntos = 0 THEN 1 ELSE 0 END) AS perdidos,
+        SUM(goles_favor) AS gf,
+        SUM(goles_contra) AS gc,
+        SUM(puntos) AS pts
+    FROM (
+        SELECT id_equipo_local AS equipo_id,
+               marcador_local AS goles_favor,
+               marcador_visitante AS goles_contra,
+               CASE WHEN marcador_local > marcador_visitante THEN 3 WHEN marcador_local = marcador_visitante THEN 1 ELSE 0 END AS puntos
+        FROM partidos WHERE estado = 'finalizado' AND marcador_local IS NOT NULL
+        UNION ALL
+        SELECT id_equipo_visitante AS equipo_id,
+               marcador_visitante AS goles_favor,
+               marcador_local AS goles_contra,
+               CASE WHEN marcador_visitante > marcador_local THEN 3 WHEN marcador_local = marcador_visitante THEN 1 ELSE 0 END AS puntos
+        FROM partidos WHERE estado = 'finalizado' AND marcador_visitante IS NOT NULL
+    ) all_matches
+    GROUP BY equipo_id
+) stats ON ee.id_equipo = stats.equipo_id
+SET
+    ee.partidos_jugados = stats.pj,
+    ee.ganados = stats.ganados,
+    ee.empatados = stats.empatados,
+    ee.perdidos = stats.perdidos,
+    ee.goles_favor = stats.gf,
+    ee.goles_contra = stats.gc,
+    ee.puntos = stats.pts;
