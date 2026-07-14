@@ -876,3 +876,20 @@ INSERT INTO patrocinadores (nombre, logo, tipo_patrocinio) VALUES
 ('Hyundai', '/img/patrocinadores/hyundai.png', 'global'),
 ('Qatar Airways', '/img/patrocinadores/qatarairways.png', 'global'),
 ('Nike', '/img/patrocinadores/nike.png', 'global');
+
+-- ============================================================================
+-- SINCRONIZAR ESTADÍSTICAS desde tablas goles y tarjetas
+-- ============================================================================
+UPDATE estadisticas_jugador ej
+JOIN (
+    SELECT id_jugador, COUNT(*) as total_goles
+    FROM goles GROUP BY id_jugador
+) g ON ej.id_jugador = g.id_jugador
+SET ej.goles = g.total_goles;
+
+UPDATE estadisticas_jugador ej
+JOIN (
+    SELECT id_jugador, COUNT(DISTINCT id_partido) as pj
+    FROM goles GROUP BY id_jugador
+) g ON ej.id_jugador = g.id_jugador
+SET ej.partidos_jugados = g.pj;
