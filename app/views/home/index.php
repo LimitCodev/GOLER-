@@ -1,12 +1,9 @@
-<!-- Scroll-to-top on page load -->
 <script>
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.scrollTo(0, 0);
 </script>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     HERO
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- HERO -->
 <section class="hero" id="inicio">
     <div class="hero-bg">
         <div class="hero-bg-image" data-parallax="0.3"></div>
@@ -80,9 +77,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     PARTIDOS — En Vivo + Próximos
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- PARTIDOS -->
 <section class="section" id="partidos">
     <div class="ghost-number">01</div>
     <div class="container">
@@ -156,9 +151,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     GRUPOS — Tabla de posiciones
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- GRUPOS -->
 <section class="section section-dark" id="grupos">
     <div class="ghost-number">02</div>
     <div class="container">
@@ -240,9 +233,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     SEMIFINALISTAS
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SEMIFINALISTAS -->
 <section class="section" id="equipos">
     <div class="ghost-number">03</div>
     <div class="container">
@@ -311,9 +302,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     ESTADÍSTICAS — Goleadores
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- ESTADISTICAS -->
 <section class="section section-dark" id="estadisticas">
     <div class="ghost-number">04</div>
     <div class="container">
@@ -390,9 +379,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     CALENDARIO / FIXTURE
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- CALENDARIO -->
 <section class="section" id="calendario">
     <div class="ghost-number">05</div>
     <div class="container">
@@ -456,9 +443,7 @@ window.scrollTo(0, 0);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     NOTICIAS
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- NOTICIAS -->
 <section class="section section-dark" id="noticias">
     <div class="ghost-number">06</div>
     <div class="container">

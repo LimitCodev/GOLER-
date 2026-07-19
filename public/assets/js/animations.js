@@ -60,9 +60,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Hero section parallax layers                                       */
-    /* ------------------------------------------------------------------ */
     initHeroParallax() {
         const hero = document.querySelector('.hero, .hero-section, [data-section="hero"]');
         if (!hero) return;
@@ -202,9 +199,6 @@ const GOLERO = {
         }
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Generic scroll reveal                                              */
-    /* ------------------------------------------------------------------ */
     initScrollReveal() {
         const selectors = [
             { sel: '.gsap-reveal, .gsap-reveal-up', from: { y: 60, opacity: 0 }, to: { y: 0, opacity: 1 } },
@@ -257,9 +251,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Section pinning for dramatic transitions                          */
-    /* ------------------------------------------------------------------ */
     initSectionPinning() {
         const pinnedSections = document.querySelectorAll('[data-pin], .pin-section');
 
@@ -305,9 +296,6 @@ const GOLERO = {
            would flash then vanish). */
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Counter animations with IntersectionObserver + GSAP                */
-    /* ------------------------------------------------------------------ */
     initCounterAnimations() {
         const counters = document.querySelectorAll('.stat-number[data-target], .count-up[data-target]');
         if (! counters.length) return;
@@ -361,9 +349,6 @@ const GOLERO = {
         }
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Match card animations                                              */
-    /* ------------------------------------------------------------------ */
     initMatchCardAnimations() {
         const cards = document.querySelectorAll('.match-card, .fixture-card');
         if (!cards.length) return;
@@ -446,9 +431,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Group tables slide in                                              */
-    /* ------------------------------------------------------------------ */
     initGroupTableAnimations() {
         const tables = document.querySelectorAll('.group-table, .group-standings, .standings-table, [data-group]');
         if (!tables.length) return;
@@ -487,9 +469,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Team selector panel animation                                      */
-    /* ------------------------------------------------------------------ */
     initTeamSelectorAnimations() {
         const teamBtns = document.querySelectorAll('.team-btn, .team-selector button, .team-button, [data-team]');
         const detailPanel = document.querySelector('.team-detail, .team-panel, .team-info-panel');
@@ -562,9 +541,6 @@ const GOLERO = {
         }
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Statistics bars fill animation                                     */
-    /* ------------------------------------------------------------------ */
     initStatsBarAnimations() {
         const bars = document.querySelectorAll('.stat-bar-fill[data-width], .bar-fill[data-width]');
         if (!bars.length) return;
@@ -623,9 +599,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  News cards entrance                                                */
-    /* ------------------------------------------------------------------ */
     initNewsAnimations() {
         const newsGrid = document.querySelector('.news-grid, .news-container, .articles-grid, [data-news]');
         if (!newsGrid) return;
@@ -663,9 +636,6 @@ const GOLERO = {
         }
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Footer reveal                                                      */
-    /* ------------------------------------------------------------------ */
     initFooterReveal() {
         const footer = document.querySelector('footer, .site-footer, [data-section="footer"]');
         if (!footer) return;
@@ -754,9 +724,6 @@ const GOLERO = {
         }
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Word-by-word text reveal                                           */
-    /* ------------------------------------------------------------------ */
     initTextReveal() {
         const revealEls = document.querySelectorAll('.reveal-text');
         if (!revealEls.length) return;
@@ -815,9 +782,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Ghost number parallax                                             */
-    /* ------------------------------------------------------------------ */
     initGhostNumbers() {
         const ghostNums = document.querySelectorAll('.ghost-number, .bg-number, .floating-number, [data-ghost]');
         if (!ghostNums.length) return;
@@ -838,9 +802,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Floating decorative elements                                       */
-    /* ------------------------------------------------------------------ */
     initFloatingElements() {
         if (this.isMobile) return;
 
@@ -917,9 +878,6 @@ const GOLERO = {
         });
     },
 
-    /* ------------------------------------------------------------------ */
-    /*  Chart.js initialization for stats page                            */
-    /* ------------------------------------------------------------------ */
     initCharts() {
         this.initTopScorersChart();
         this.initGoalsByConfederationChart();

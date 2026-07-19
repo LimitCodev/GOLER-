@@ -1,11 +1,7 @@
-/* ==========================================================================
    GOLERO World Cup 2026 - Responsive Styles
    Breakpoints: 480px | 768px | 1024px | 1280px | 1920px
-   ========================================================================== */
 
-/* ==========================================================================
    1. CSS Custom Properties (Base / Desktop First)
-   ========================================================================== */
 :root {
     --section-padding: 80px 5%;
     --container-max: 1200px;
@@ -19,9 +15,7 @@
     --font-scale: 1;
 }
 
-/* ==========================================================================
    2. LARGE SCREENS (min-width: 1920px)
-   ========================================================================== */
 @media (min-width: 1920px) {
     :root {
         --container-max: 1440px;
@@ -44,7 +38,6 @@
         padding: 0 6%;
     }
 
-    /* Hero Section */
     .hero {
         min-height: 100vh;
         padding: 120px 8%;
@@ -70,13 +63,11 @@
         font-size: 1.15rem;
     }
 
-    /* Ghost / Decorative Numbers */
     .ghost-number {
         font-size: 28rem;
         opacity: 0.04;
     }
 
-    /* Navbar */
     .navbar {
         padding: 0 6%;
         height: 80px;
@@ -94,7 +85,6 @@
         font-size: 1.05rem;
     }
 
-    /* Sections */
     section {
         padding: var(--section-padding);
     }
@@ -109,7 +99,6 @@
         max-width: 650px;
     }
 
-    /* Groups Grid */
     .groups-grid {
         grid-template-columns: repeat(4, 1fr);
         gap: 36px;
@@ -131,7 +120,6 @@
         font-size: 1rem;
     }
 
-    /* Stats Section */
     .stats-grid {
         grid-template-columns: repeat(4, 1fr);
         gap: 36px;
@@ -149,7 +137,6 @@
         font-size: 1.05rem;
     }
 
-    /* Match Cards */
     .match-card {
         padding: 32px;
         border-radius: 20px;
@@ -163,7 +150,6 @@
         font-size: 2rem;
     }
 
-    /* News Grid */
     .news-grid {
         grid-template-columns: repeat(3, 1fr);
         gap: 36px;
@@ -181,7 +167,6 @@
         font-size: 1.3rem;
     }
 
-    /* Footer */
     .footer {
         padding: 60px 8% 40px;
     }
@@ -196,7 +181,6 @@
         line-height: 1.7;
     }
 
-    /* Buttons */
     .btn {
         padding: 14px 36px;
         font-size: 1rem;
@@ -207,7 +191,6 @@
         font-size: 1.1rem;
     }
 
-    /* Admin Panel */
     .admin-sidebar {
         width: 300px;
         padding: 32px 24px;
@@ -217,7 +200,6 @@
         padding: 40px;
     }
 
-    /* Fixtures / Timeline */
     .fixtures-timeline {
         gap: 48px;
     }
@@ -231,9 +213,7 @@
     }
 }
 
-/* ==========================================================================
    3. LAPTOPS / STANDARD DESKTOP (max-width: 1280px)
-   ========================================================================== */
 @media (max-width: 1280px) {
     :root {
         --container-max: 1100px;
@@ -274,9 +254,7 @@
     }
 }
 
-/* ==========================================================================
    4. TABLETS (max-width: 1024px)
-   ========================================================================== */
 @media (max-width: 1024px) {
     :root {
         --section-padding: 60px 4%;
@@ -293,7 +271,6 @@
         padding: 0 4%;
     }
 
-    /* Navbar */
     .navbar {
         padding: 0 4%;
         height: var(--navbar-height);
@@ -315,7 +292,6 @@
         padding: 10px 24px;
     }
 
-    /* Hero Section */
     .hero {
         min-height: 90vh;
         padding: 100px 4% 80px;
@@ -341,13 +317,11 @@
         padding: 6px 16px;
     }
 
-    /* Ghost / Decorative Numbers */
     .ghost-number {
         font-size: 18rem;
         opacity: 0.035;
     }
 
-    /* Section Headers */
     section {
         padding: var(--section-padding);
     }
@@ -395,7 +369,6 @@
         letter-spacing: 0.5px;
     }
 
-    /* Stats Grid */
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: var(--grid-gap);
@@ -418,7 +391,6 @@
         font-size: 0.92rem;
     }
 
-    /* Match Cards */
     .match-card {
         padding: 22px;
         border-radius: 16px;
@@ -445,7 +417,6 @@
         padding: 4px 10px;
     }
 
-    /* News Grid */
     .news-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
@@ -475,7 +446,6 @@
         font-size: 0.8rem;
     }
 
-    /* Footer */
     .footer {
         padding: 50px 4% 30px;
     }
@@ -496,7 +466,6 @@
         padding-top: 24px;
     }
 
-    /* Buttons */
     .btn {
         padding: 12px 28px;
         font-size: 0.95rem;
@@ -507,7 +476,6 @@
         font-size: 1rem;
     }
 
-    /* Fixtures / Timeline */
     .fixtures-timeline {
         gap: 36px;
     }
@@ -524,7 +492,6 @@
         font-size: 0.9rem;
     }
 
-    /* Venuemap / Stadium Section */
     .venue-card {
         padding: 22px;
     }
@@ -537,7 +504,6 @@
         font-size: 0.88rem;
     }
 
-    /* Countdown */
     .countdown {
         gap: 20px;
     }
@@ -555,7 +521,6 @@
         font-size: 0.72rem;
     }
 
-    /* Admin Panel */
     .admin-sidebar {
         width: 240px;
         padding: 24px 16px;
@@ -574,7 +539,6 @@
         font-size: 1.6rem;
     }
 
-    /* Tables inside admin */
     .admin-table {
         font-size: 0.88rem;
     }
@@ -584,16 +548,13 @@
         padding: 10px 14px;
     }
 
-    /* Animations - reduce ghost number movement */
     @keyframes ghostFloat {
         0%, 100% { transform: translateY(0) rotate(-5deg); }
         50% { transform: translateY(-10px) rotate(-3deg); }
     }
 }
 
-/* ==========================================================================
    5. MOBILE LANDSCAPE & SMALL TABLETS (max-width: 768px)
-   ========================================================================== */
 @media (max-width: 768px) {
     :root {
         --section-padding: 48px 4%;
@@ -606,7 +567,6 @@
         --touch-target: 44px;
     }
 
-    /* Safe area insets for notch phones */
     body {
         padding-top: env(safe-area-inset-top);
         padding-bottom: env(safe-area-inset-bottom);
@@ -635,7 +595,6 @@
         display: block;
     }
 
-    /* Hero Section - Stack Vertically */
     .hero {
         min-height: auto;
         padding: 80px 4% 60px;
@@ -682,13 +641,11 @@
         font-size: 0.78rem;
     }
 
-    /* Ghost / Decorative Numbers */
     .ghost-number {
         font-size: 12rem;
         opacity: 0.03;
     }
 
-    /* Section Headers */
     section {
         padding: var(--section-padding);
     }
@@ -706,7 +663,6 @@
         margin-bottom: 36px;
     }
 
-    /* Groups Grid - Single Column */
     .groups-grid {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -722,7 +678,6 @@
         margin-bottom: 10px;
     }
 
-    /* Simplify group tables - hide some columns on mobile */
     .group-table {
         width: 100%;
         overflow-x: auto;
@@ -783,7 +738,6 @@
         font-size: 0.82rem;
     }
 
-    /* Match Cards - Vertical Layout */
     .matches-grid {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -842,7 +796,6 @@
         padding: 3px 8px;
     }
 
-    /* News Grid - Single Column */
     .news-grid {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -880,7 +833,6 @@
         padding: 3px 8px;
     }
 
-    /* Fixtures / Timeline */
     .fixtures-timeline {
         gap: 24px;
     }
@@ -918,7 +870,6 @@
         font-size: 0.75rem;
     }
 
-    /* Countdown */
     .countdown {
         gap: 12px;
     }
@@ -936,7 +887,6 @@
         font-size: 0.68rem;
     }
 
-    /* Venue / Stadium Cards */
     .venues-grid {
         grid-template-columns: 1fr;
         gap: 16px;
@@ -1032,7 +982,6 @@
         padding: 6px 8px;
     }
 
-    /* Buttons - Larger touch targets */
     .btn {
         padding: 12px 24px;
         font-size: 0.92rem;
@@ -1057,7 +1006,6 @@
         padding: 0;
     }
 
-    /* Forms */
     .form-group {
         margin-bottom: 16px;
     }
@@ -1080,7 +1028,6 @@
         min-height: 100px;
     }
 
-    /* Admin Panel - Stack sidebar */
     .admin-layout {
         flex-direction: column;
     }
@@ -1123,7 +1070,6 @@
         gap: 10px;
     }
 
-    /* Admin Table */
     .admin-table-wrapper {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
@@ -1144,7 +1090,6 @@
         display: none;
     }
 
-    /* Modal */
     .modal {
         padding: 16px;
         border-radius: 16px;
@@ -1169,13 +1114,11 @@
         width: 100%;
     }
 
-    /* Tooltip - hide on touch devices */
     [data-tooltip]::before,
     [data-tooltip]::after {
         display: none !important;
     }
 
-    /* Scrollbar */
     ::-webkit-scrollbar {
         width: 4px;
         height: 4px;
@@ -1190,7 +1133,6 @@
         border-radius: 4px;
     }
 
-    /* Tabs */
     .tabs {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
@@ -1210,7 +1152,6 @@
         border-radius: 8px;
     }
 
-    /* Pagination */
     .pagination {
         gap: 6px;
         flex-wrap: wrap;
@@ -1232,7 +1173,6 @@
         padding: 0 12px;
     }
 
-    /* Dropdown */
     .dropdown__menu {
         position: fixed;
         top: var(--navbar-height);
@@ -1250,7 +1190,6 @@
         border-radius: 8px;
     }
 
-    /* Search Bar */
     .search-bar {
         flex-direction: column;
         gap: 10px;
@@ -1266,7 +1205,6 @@
         min-height: var(--touch-target);
     }
 
-    /* Player Cards */
     .players-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
@@ -1293,7 +1231,6 @@
         font-size: 0.75rem;
     }
 
-    /* Bracket / Knockout Stage */
     .bracket {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
@@ -1319,7 +1256,6 @@
         font-size: 0.9rem;
     }
 
-    /* Live indicator */
     .live-indicator {
         font-size: 0.7rem;
         padding: 2px 8px;
@@ -1330,7 +1266,6 @@
         height: 6px;
     }
 
-    /* Animations - reduce movement on mobile */
     @keyframes ghostFloat {
         0%, 100% { transform: translateY(0) rotate(-5deg); }
         50% { transform: translateY(-5px) rotate(-3deg); }
@@ -1364,9 +1299,7 @@
     }
 }
 
-/* ==========================================================================
    6. SMALL PHONES (max-width: 480px)
-   ========================================================================== */
 @media (max-width: 480px) {
     :root {
         --section-padding: 36px 4%;
@@ -1391,7 +1324,6 @@
         padding: 0 3%;
     }
 
-    /* Navbar */
     .navbar {
         padding: 0 3%;
         height: var(--navbar-height);
@@ -1425,7 +1357,6 @@
         font-size: 0.9rem;
     }
 
-    /* Hero Section */
     .hero {
         padding: 60px 3% 40px;
         min-height: auto;
@@ -1463,13 +1394,11 @@
         padding: 4px 12px;
     }
 
-    /* Ghost / Decorative Numbers - Minimal */
     .ghost-number {
         font-size: 8rem;
         opacity: 0.025;
     }
 
-    /* Section Headers */
     section {
         padding: var(--section-padding);
     }
@@ -1487,7 +1416,6 @@
         margin-bottom: 24px;
     }
 
-    /* Groups Grid - Full Width */
     .groups-grid {
         grid-template-columns: 1fr;
         gap: 10px;
@@ -1528,7 +1456,6 @@
         letter-spacing: 0.3px;
     }
 
-    /* Hide extra columns on small screens */
     .group-table .hide-xs,
     .group-table th:nth-child(n+5),
     .group-table td:nth-child(n+5) {
@@ -1540,7 +1467,6 @@
         display: none;
     }
 
-    /* Stats Grid - Stack */
     .stats-grid {
         grid-template-columns: 1fr;
         gap: 10px;
@@ -1572,7 +1498,6 @@
         font-size: 0.78rem;
     }
 
-    /* Match Cards */
     .matches-grid {
         gap: 10px;
     }
@@ -1619,7 +1544,6 @@
         padding: 2px 6px;
     }
 
-    /* News Grid */
     .news-grid {
         gap: 12px;
     }
@@ -1662,7 +1586,6 @@
         min-height: var(--touch-target);
     }
 
-    /* Fixtures / Timeline */
     .fixtures-timeline {
         gap: 18px;
     }
@@ -1697,7 +1620,6 @@
         font-size: 0.7rem;
     }
 
-    /* Countdown */
     .countdown {
         gap: 8px;
     }
@@ -1716,7 +1638,6 @@
         font-size: 0.62rem;
     }
 
-    /* Venue Cards */
     .venues-grid {
         gap: 12px;
     }
@@ -1742,7 +1663,6 @@
         font-size: 0.78rem;
     }
 
-    /* Footer - Single Column */
     .footer {
         padding: 32px 3% 20px;
     }
@@ -1801,7 +1721,6 @@
         padding: 6px;
     }
 
-    /* Buttons - Full Width */
     .btn {
         padding: 14px 20px;
         font-size: 0.88rem;
@@ -1836,7 +1755,6 @@
         width: 100%;
     }
 
-    /* Forms */
     .form-group {
         margin-bottom: 14px;
     }
@@ -1875,7 +1793,6 @@
         font-size: 0.75rem;
     }
 
-    /* Admin Panel - Full Mobile */
     .admin-sidebar {
         width: 100%;
         padding: 12px;
@@ -1911,7 +1828,6 @@
         width: 100%;
     }
 
-    /* Admin Table - Horizontal scroll */
     .admin-table {
         min-width: 500px;
         font-size: 0.78rem;
@@ -1926,7 +1842,6 @@
         display: none;
     }
 
-    /* Admin Cards */
     .admin-card {
         padding: 14px;
         border-radius: 12px;
@@ -1944,7 +1859,6 @@
         font-size: 0.78rem;
     }
 
-    /* Modal - Full Screen on Small Phones */
     .modal {
         padding: 12px;
         border-radius: 12px;
@@ -1977,7 +1891,6 @@
         padding: 12px 16px;
     }
 
-    /* Tabs */
     .tabs__list {
         gap: 2px;
     }
@@ -1988,7 +1901,6 @@
         min-height: var(--touch-target);
     }
 
-    /* Pagination */
     .pagination {
         gap: 4px;
     }
@@ -2012,7 +1924,6 @@
         min-height: var(--touch-target);
     }
 
-    /* Player Cards */
     .players-grid {
         grid-template-columns: 1fr;
         gap: 10px;
@@ -2048,7 +1959,6 @@
         font-size: 0.65rem;
     }
 
-    /* Bracket */
     .bracket {
         padding-bottom: 12px;
         margin: 0 -3%;
@@ -2086,7 +1996,6 @@
         padding: 2px 6px;
     }
 
-    /* Alert / Notification */
     .alert {
         padding: 12px;
         border-radius: 10px;
@@ -2100,13 +2009,11 @@
         height: var(--touch-target);
     }
 
-    /* Badge */
     .badge {
         font-size: 0.68rem;
         padding: 2px 7px;
     }
 
-    /* Live indicator */
     .live-indicator {
         font-size: 0.65rem;
         padding: 2px 6px;
@@ -2117,7 +2024,6 @@
         height: 5px;
     }
 
-    /* Skeleton / Loading */
     .skeleton {
         border-radius: 8px;
     }
@@ -2135,7 +2041,6 @@
         height: 48px;
     }
 
-    /* Accordion */
     .accordion__item {
         border-radius: 10px;
         margin-bottom: 8px;
@@ -2152,7 +2057,6 @@
         font-size: 0.85rem;
     }
 
-    /* Chat / Comment */
     .comment {
         padding: 10px;
         border-radius: 10px;
@@ -2175,7 +2079,6 @@
         font-size: 0.68rem;
     }
 
-    /* Avatar */
     .avatar {
         width: 32px;
         height: 32px;
@@ -2191,7 +2094,6 @@
         height: 48px;
     }
 
-    /* Toast Notifications */
     .toast {
         left: 8px;
         right: 8px;
@@ -2209,7 +2111,6 @@
         min-height: var(--touch-target);
     }
 
-    /* Breadcrumb */
     .breadcrumb {
         flex-wrap: wrap;
         gap: 4px;
@@ -2223,7 +2124,6 @@
         font-size: 0.72rem;
     }
 
-    /* Tag List */
     .tag-list {
         gap: 6px;
     }
@@ -2234,7 +2134,6 @@
         min-height: 28px;
     }
 
-    /* Progress Bar */
     .progress {
         height: 6px;
         border-radius: 3px;
@@ -2245,7 +2144,6 @@
         margin-bottom: 4px;
     }
 
-    /* Switch / Toggle */
     .switch {
         min-width: 48px;
         min-height: 28px;
@@ -2261,7 +2159,6 @@
         height: 22px;
     }
 
-    /* Chip / Filter */
     .chip {
         padding: 6px 12px;
         min-height: 32px;
@@ -2273,7 +2170,6 @@
         padding: 6px 12px;
     }
 
-    /* Animations - Minimal on small phones */
     @keyframes ghostFloat {
         0%, 100% { transform: translateY(0) rotate(-5deg); }
         50% { transform: translateY(-3px) rotate(-2deg); }
@@ -2307,11 +2203,8 @@
     }
 }
 
-/* ==========================================================================
    7. TOUCH DEVICE DETECTION
-   ========================================================================== */
 @media (pointer: coarse) {
-    /* Disable custom cursor on touch devices */
     * {
         cursor: auto !important;
     }
@@ -2320,7 +2213,6 @@
         cursor: pointer;
     }
 
-    /* Remove hover-dependent visual effects */
     .btn:hover {
         transform: none;
         box-shadow: none;
@@ -2373,24 +2265,20 @@
         background: rgba(255, 255, 255, 0.08);
     }
 
-    /* Increase minimum touch targets */
     a, button, [role="button"] {
         min-height: 44px;
         min-width: 44px;
     }
 
-    /* Remove cursor-based animations */
     .hero-bg:hover {
         transform: none;
     }
 
-    /* Simplify focus styles */
     :focus-visible {
         outline: 2px solid var(--color-primary, #00e676);
         outline-offset: 2px;
     }
 
-    /* No hover underline effect */
     a {
         text-decoration-skip-ink: auto;
     }
@@ -2400,23 +2288,18 @@
     }
 }
 
-/* ==========================================================================
    8. TOUCH PHONE SPECIFIC (hover: none AND pointer: coarse)
-   ========================================================================== */
 @media (hover: none) and (pointer: coarse) {
-    /* Remove all hover states */
     :hover {
         transform: none !important;
     }
 
-    /* Active states for feedback */
     .btn:active,
     button:active {
         transform: scale(0.96);
         transition: transform 0.1s ease;
     }
 
-    /* Touch-friendly tap highlights */
     .match-card,
     .news-card,
     .group-card,
@@ -2430,9 +2313,7 @@
     }
 }
 
-/* ==========================================================================
    9. SAFE AREA INSETS (Notch Devices / iPhone X+)
-   ========================================================================== */
 @supports (padding: env(safe-area-inset-top)) {
     body {
         padding-top: env(safe-area-inset-top);
@@ -2454,7 +2335,6 @@
         padding-top: max(env(safe-area-inset-top), 80px);
     }
 
-    /* Full-screen modals respect safe areas */
     .modal--fullscreen {
         padding-top: env(safe-area-inset-top);
         padding-bottom: env(safe-area-inset-bottom);
@@ -2462,21 +2342,17 @@
         padding-right: env(safe-area-inset-right);
     }
 
-    /* Mobile nav respects safe areas */
     .nav-links {
         top: var(--navbar-height);
         padding-bottom: max(env(safe-area-inset-bottom), 16px);
     }
 
-    /* Toast respects bottom safe area */
     .toast {
         bottom: calc(16px + env(safe-area-inset-bottom));
     }
 }
 
-/* ==========================================================================
    10. REDUCED MOTION - Disable All Animations
-   ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -2487,12 +2363,10 @@
         scroll-behavior: auto !important;
     }
 
-    /* Disable ghost number floating */
     .ghost-number {
         animation: none !important;
     }
 
-    /* Disable fade-in animations */
     .fade-in,
     .fade-in-up,
     .slide-in,
@@ -2503,70 +2377,56 @@
         transform: none !important;
     }
 
-    /* Disable parallax */
     .parallax {
         transform: none !important;
     }
 
-    /* Disable live indicator pulse */
     .live-indicator__dot {
         animation: none !important;
     }
 
-    /* Disable countdown flip effect */
     .countdown__number {
         transition: none !important;
     }
 
-    /* Disable progress bar animation */
     .progress__bar {
         transition: width 0.01ms !important;
     }
 
-    /* No smooth scrolling */
     html {
         scroll-behavior: auto;
     }
 
-    /* Static hero background */
     .hero__bg {
         animation: none !important;
     }
 
-    /* No loading spinner animation */
     .spinner {
         animation: none !important;
     }
 
-    /* No modal slide-in */
     .modal {
         transform: none !important;
     }
 
-    /* No dropdown animation */
     .dropdown__menu {
         transform: none !important;
     }
 
-    /* No toast slide-in */
     .toast {
         transform: none !important;
     }
 
-    /* No accordion transition */
     .accordion__content {
         transition: none !important;
     }
 
-    /* Instant hover effects */
     .btn {
         transition: none !important;
     }
 }
 
-/* ==========================================================================
    11. PRINT STYLES
-   ========================================================================== */
 @media print {
     /* Hide navigation, footer, and interactive elements */
     .navbar,
@@ -2600,7 +2460,6 @@
         display: none !important;
     }
 
-    /* Reset colors for print */
     * {
         color: #000 !important;
         background: #fff !important;
@@ -2616,7 +2475,6 @@
         padding: 0;
     }
 
-    /* Show links with URLs */
     a[href]::after {
         content: " (" attr(href) ")";
         font-size: 0.8em;
@@ -2628,7 +2486,6 @@
         content: "";
     }
 
-    /* Page layout */
     .container,
     .container-fluid {
         max-width: 100%;
@@ -2636,7 +2493,6 @@
         margin: 0;
     }
 
-    /* Hero section */
     .hero {
         min-height: auto;
         padding: 20px 0;
@@ -2647,7 +2503,6 @@
         font-size: 24pt;
     }
 
-    /* Images */
     img {
         max-width: 100% !important;
         page-break-inside: avoid;
@@ -2660,7 +2515,6 @@
         display: none;
     }
 
-    /* Tables */
     .group-table,
     .admin-table {
         border-collapse: collapse;
@@ -2676,13 +2530,11 @@
         font-size: 10pt;
     }
 
-    /* Headings */
     h1, h2, h3, h4, h5, h6 {
         page-break-after: avoid;
         page-break-inside: avoid;
     }
 
-    /* Cards */
     .match-card,
     .news-card,
     .group-card,
@@ -2696,7 +2548,6 @@
         page-break-inside: avoid;
     }
 
-    /* Section breaks */
     section {
         page-break-before: auto;
         page-break-after: always;
@@ -2707,25 +2558,21 @@
         page-break-after: auto;
     }
 
-    /* Stats */
     .stats-grid {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
     }
 
-    /* News Grid */
     .news-grid {
         grid-template-columns: 1fr;
     }
 
-    /* Groups Grid */
     .groups-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
     }
 
-    /* Footer in print */
     .footer::before {
         content: "---";
         display: block;
@@ -2733,7 +2580,6 @@
         margin: 20px 0;
     }
 
-    /* Page numbers */
     @page {
         margin: 2cm;
         size: A4;
@@ -2743,12 +2589,10 @@
         margin-top: 0;
     }
 
-    /* No background images */
     * {
         background-image: none !important;
     }
 
-    /* Force text color */
     h1, h2, h3, h4, h5, h6 {
         color: #000 !important;
     }
@@ -2757,16 +2601,13 @@
         color: #333 !important;
     }
 
-    /* Show aria-label text */
     [aria-label]::before {
         content: attr(aria-label) ": ";
         font-weight: bold;
     }
 }
 
-/* ==========================================================================
    12. DARK MODE (Default - Explicit declaration)
-   ========================================================================== */
 :root {
     --color-bg: #0a0a0f;
     --color-bg-secondary: #12121a;
@@ -2805,9 +2646,7 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* ==========================================================================
    13. HIGH CONTRAST / FORCED COLORS (Windows High Contrast)
-   ========================================================================== */
 @media (forced-colors: active) {
     .btn {
         border: 2px solid ButtonText;
@@ -2845,9 +2684,7 @@ body {
     }
 }
 
-/* ==========================================================================
    14. LANDSCAPE PHONE ORIENTATION
-   ========================================================================== */
 @media (max-height: 420px) and (orientation: landscape) {
     .hero {
         min-height: auto;
@@ -2948,9 +2785,7 @@ body {
     }
 }
 
-/* ==========================================================================
    15. PORTRAIT LANDSCAPE TABLET ORIENTATION
-   ========================================================================== */
 @media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
     .groups-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -2988,9 +2823,7 @@ body {
     }
 }
 
-/* ==========================================================================
    16. ULTRA WIDE SCREENS (min-width: 2560px)
-   ========================================================================== */
 @media (min-width: 2560px) {
     :root {
         --container-max: 1800px;
@@ -3029,9 +2862,7 @@ body {
     }
 }
 
-/* ==========================================================================
    17. HOVER MEDIA QUERY - Desktop Hover Devices
-   ========================================================================== */
 @media (hover: hover) and (pointer: fine) {
     .btn:hover {
         transform: translateY(-2px);
@@ -3115,9 +2946,7 @@ body {
     }
 }
 
-/* ==========================================================================
    18. SCROLLBAR STYLING
-   ========================================================================== */
 ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
@@ -3136,15 +2965,12 @@ body {
     background: rgba(255, 255, 255, 0.25);
 }
 
-/* Firefox scrollbar */
 * {
     scrollbar-width: thin;
     scrollbar-color: rgba(255, 255, 255, 0.15) var(--color-bg-secondary);
 }
 
-/* ==========================================================================
    19. SELECTION STYLES
-   ========================================================================== */
 ::selection {
     background: rgba(0, 230, 118, 0.3);
     color: #fff;
@@ -3155,9 +2981,7 @@ body {
     color: #fff;
 }
 
-/* ==========================================================================
    20. UTILITY CLASSES FOR RESPONSIVE VISIBILITY
-   ========================================================================== */
 .hide-desktop {
     display: none !important;
 }

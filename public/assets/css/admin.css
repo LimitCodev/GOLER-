@@ -1,9 +1,6 @@
-/* ============================================
    GOLERO Admin Panel - Complete Stylesheet
    Dark Theme | Gold + Green | Responsive
-   ============================================ */
 
-/* -------------------------------------------
    1. CSS Variables
    ------------------------------------------- */
 :root {
@@ -50,7 +47,6 @@
   --transition-fast: 0.15s ease;
 }
 
-/* -------------------------------------------
    2. Reset & Base
    ------------------------------------------- */
 *,
@@ -72,7 +68,6 @@ body.admin-body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* -------------------------------------------
    3. Admin Wrapper
    ------------------------------------------- */
 .admin-wrapper {
@@ -81,7 +76,6 @@ body.admin-body {
   position: relative;
 }
 
-/* -------------------------------------------
    4. Sidebar
    ------------------------------------------- */
 .admin-sidebar {
@@ -199,7 +193,6 @@ body.admin-body {
   font-size: 0.8rem;
 }
 
-/* -------------------------------------------
    5. Main Content Area
    ------------------------------------------- */
 .admin-main {
@@ -215,7 +208,6 @@ body.admin-body {
   flex: 1;
 }
 
-/* -------------------------------------------
    6. Page Header
    ------------------------------------------- */
 .page-header {
@@ -241,7 +233,6 @@ body.admin-body {
   margin-top: 4px;
 }
 
-/* -------------------------------------------
    7. Admin Header
    ------------------------------------------- */
 .admin-header {
@@ -307,7 +298,6 @@ body.admin-body {
   color: var(--gold);
 }
 
-/* -------------------------------------------
    8. Dashboard Stats
    ------------------------------------------- */
 .stats-grid-admin {
@@ -382,7 +372,6 @@ body.admin-body {
   letter-spacing: 0.5px;
 }
 
-/* -------------------------------------------
    9. Sections
    ------------------------------------------- */
 .admin-section {
@@ -440,7 +429,6 @@ body.admin-body {
   box-shadow: var(--shadow);
 }
 
-/* -------------------------------------------
    10. Tables
    ------------------------------------------- */
 .admin-table-responsive {
@@ -523,7 +511,6 @@ body.admin-body {
   white-space: nowrap;
 }
 
-/* -------------------------------------------
    11. Buttons
    ------------------------------------------- */
 .btn {
@@ -550,7 +537,6 @@ body.admin-body {
   pointer-events: none;
 }
 
-/* Gold Button (Primary) */
 .btn-gold {
   display: inline-flex;
   align-items: center;
@@ -583,7 +569,6 @@ body.admin-body {
   transform: translateY(0);
 }
 
-/* Ghost Button */
 .btn-ghost {
   display: inline-flex;
   align-items: center;
@@ -609,7 +594,6 @@ body.admin-body {
   border-color: var(--border-light);
 }
 
-/* Small Button */
 .btn-sm {
   padding: 6px 14px;
   font-size: 0.78rem;
@@ -643,7 +627,6 @@ body.admin-body {
   background: rgba(255, 255, 255, 0.04);
 }
 
-/* Edit Button */
 .btn-edit {
   color: var(--blue);
   border-color: var(--border);
@@ -659,7 +642,6 @@ body.admin-body {
   height: 16px;
 }
 
-/* Delete Button */
 .btn-delete {
   color: var(--red);
   border-color: var(--border);
@@ -675,7 +657,6 @@ body.admin-body {
   height: 16px;
 }
 
-/* -------------------------------------------
    12. Modals
    ------------------------------------------- */
 .modal-overlay {
@@ -778,7 +759,6 @@ body.admin-body {
   max-width: 960px;
 }
 
-/* -------------------------------------------
    13. Forms
    ------------------------------------------- */
 .form-grid {
@@ -951,7 +931,6 @@ body.admin-body {
   border-top: 1px solid var(--border);
 }
 
-/* -------------------------------------------
    14. Badges
    ------------------------------------------- */
 .badge {
@@ -1026,7 +1005,6 @@ body.admin-body {
   box-shadow: 0 0 8px rgba(255, 201, 60, 0.3);
 }
 
-/* -------------------------------------------
    15. Alerts
    ------------------------------------------- */
 .alert {
@@ -1064,7 +1042,6 @@ body.admin-body {
   color: var(--gold);
 }
 
-/* -------------------------------------------
    16. Pagination
    ------------------------------------------- */
 .pagination {
@@ -1115,7 +1092,6 @@ body.admin-body {
   margin-left: 12px;
 }
 
-/* -------------------------------------------
    17. Responsive
    ------------------------------------------- */
 @media (max-width: 1200px) {
@@ -1247,7 +1223,6 @@ body.admin-body {
   }
 }
 
-/* -------------------------------------------
    18. Scrollbar Global
    ------------------------------------------- */
 ::-webkit-scrollbar {
@@ -1268,7 +1243,6 @@ body.admin-body {
   background: var(--text-dim);
 }
 
-/* -------------------------------------------
    19. Utility Classes
    ------------------------------------------- */
 .text-gold { color: var(--gold); }

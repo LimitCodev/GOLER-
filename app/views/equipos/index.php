@@ -1,6 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     EQUIPOS — 48 Selecciones del Mundial FIFA 2026
-     ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- EQUIPOS -->
 
 <?php
 $flags = [
@@ -207,9 +205,6 @@ $equipos_count = count($equipos ?? []);
     </div>
 </section>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     EQUIPOS — JavaScript: Continent Filtering
-     ═══════════════════════════════════════════════════════════════════════════ -->
 <script>
 document.addEventListener('DOMContentLoaded', function () {
     var filterContainer = document.getElementById('continentFilter');
